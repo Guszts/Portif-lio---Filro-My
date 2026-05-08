@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-bg-main: #F6F4EE;
+  --color-bg-soft: #F1EFE8;
+  --color-bg-card: #FFFFFF;
+  --color-bg-dark: #082B3A;
+
+  --color-text-main: #082B3A;
+  --color-text-secondary: #2F3D42;
+  --color-text-muted: #667174;
+  --color-text-light: #FFFFFF;
+
+  --color-primary: #19777A;
+  --color-primary-dark: #0F5E61;
+  --color-primary-soft: #DDEEEE;
+
+  --color-accent-warm: #F4C247;
+  --color-accent-coral: #E86F52;
+  --color-accent-muted: #C9865C;
+
+  --color-border-soft: #E3DED3;
+  --color-border-strong: #D5CDBF;
+
+  --shadow-soft: 0 18px 55px rgba(8, 43, 58, 0.08);
+  --shadow-medium: 0 28px 80px rgba(8, 43, 58, 0.13);
+  --shadow-card-hover: 0 32px 90px rgba(8, 43, 58, 0.16);
+}
+
+@layer base {
+  html, body {
+    @apply bg-bg-main text-text-secondary font-sans antialiased;
+    scroll-behavior: smooth;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading text-text-main tracking-tight;
+  }
+}
