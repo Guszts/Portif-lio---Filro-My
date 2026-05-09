@@ -78,19 +78,14 @@ export function PortfolioCard({ title, segment, description, url, urlDisplay, de
           {description}
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-3 mt-auto">
+        <div className="flex flex-col gap-3 mt-auto">
           {detailUrl ? (
-            <>
-              <Button href={url} variant="primary" className="w-full sm:w-auto px-6 h-11 text-[14px]">
-                Link externo
-              </Button>
-              <Button to={detailUrl} variant="secondary" className="w-full sm:w-auto px-6 h-11 text-[14px]">
-                Detalhes
-              </Button>
-            </>
+            <Button to={detailUrl} variant="secondary" className="w-full h-11 text-[14px]">
+              Ver modelo integrado
+            </Button>
           ) : (
             <Button href={url} variant="secondary" className="w-full h-11 text-[14px]">
-              Ver modelo
+              Acessar site
             </Button>
           )}
         </div>
